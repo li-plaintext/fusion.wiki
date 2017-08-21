@@ -18,3 +18,10 @@ drwxr-xr-x  13 lixu  staff  442 21 Aug 16:26 .git
 -rw-r--r--   1 lixu  staff    0 21 Aug 16:26 build_SMS.sh
 
 
+total 8
+drwxr-xr-x   5 lixu  staff  170 21 Aug 16:27 .
+drwxr-xr-x   8 lixu  staff  272 21 Aug 16:27 ..
+drwxr-xr-x  13 lixu  staff  442 21 Aug 16:27 .git
+-rw-r--r--   1 lixu  staff  794 21 Aug 16:27 Home.md
+-rw-r--r--   1 lixu  staff    0 21 Aug 16:27 build_SMS.sh
+
